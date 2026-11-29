@@ -58,7 +58,7 @@
   },
   "license": "ISC",
   "dependencies": {
-    "@adaptivestone/framework": "^5.7.1",
+    "@adaptivestone/framework": "^5.7.2",
     "@adaptivestone/framework-module-email": "^2.1.2",
     "@sentry/node": "^11.20.0",
     "i18next": "^27.2.10",
