@@ -207,6 +207,8 @@ request: object().shape({
 > field always arrives as an array, so check the array as a whole (a bare
 > `z.instanceof(File)` rejects every upload), for example
 > `z.custom<File[]>((v) => Array.isArray(v) && v.every((f) => f instanceof File), 'not a file')`.
+> Each file has `filepath` (the temporary file on disk), `originalFilename`
+> (may be `null` or `undefined`), `mimetype` and `size`.
 > `YupFile` is deprecated.
 
 ## Handler Method Patterns

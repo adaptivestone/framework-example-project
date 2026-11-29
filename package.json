@@ -58,19 +58,19 @@
   },
   "license": "ISC",
   "dependencies": {
-    "@adaptivestone/framework": "^5.7.0",
+    "@adaptivestone/framework": "^5.7.1",
     "@adaptivestone/framework-module-email": "^2.1.2",
-    "@sentry/node": "^11.16.0",
-    "i18next": "^27.2.4",
-    "i18next-fs-backend": "^2.7.1",
+    "@sentry/node": "^11.20.0",
+    "i18next": "^27.2.10",
+    "i18next-fs-backend": "^2.7.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@types/express": "^5.0.6",
     "mongodb-memory-server": "^11.4.0",
     "nodemon": "^3.1.14",
-    "oxc-parser": "^0.159.0",
+    "oxc-parser": "^0.160.0",
     "typescript": "^7.0.2"
   },
   "overrides": {
